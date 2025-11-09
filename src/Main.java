@@ -74,7 +74,7 @@ public class Main {
                 }
 
                 // Обработка деления на ноль
-                if (choice == 6 || choice == 7 && b == 0) {
+                if ((choice == 6 || choice == 7) && b == 0) {
                     System.out.println("Ошибка: деление на ноль невозможно!");
                     continue;
                 }
